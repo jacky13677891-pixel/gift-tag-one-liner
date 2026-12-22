@@ -2,6 +2,7 @@
 import os
 
 # The tag, assembled from short pieces so the line stays readable.
+# Revised after confirmation: same line, clearer gate handling below.
 FRAGMENTS = [
     "To Dad, from Santa: ",
     "batteries not included, ",
